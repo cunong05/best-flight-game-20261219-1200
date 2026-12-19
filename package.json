@@ -1,0 +1,1 @@
+{"description":"Skyline Courier: Ring Run, a chase and cockpit flight game over an island.","license":"MIT","name":"skyline-courier-ring-run","private":true,"scripts":{"build":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","start":"node serve.ts"},"type":"module","version":"1.0.0"}
